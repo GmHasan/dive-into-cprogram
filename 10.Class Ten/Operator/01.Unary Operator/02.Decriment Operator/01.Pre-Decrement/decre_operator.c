@@ -4,7 +4,7 @@ int main() {
     int a, x;
     a = 5;
 
-    // "a" variable er value er sathe aage 1 biyog hobe, the "x" variable e assign hobe
+    // "a" variable er value er sathe aage 1 biyog hobe, then "x" variable e assign hobe
     x = --a;
 
     printf("The Pre-Increment Value is = %d\n", x); // 4
