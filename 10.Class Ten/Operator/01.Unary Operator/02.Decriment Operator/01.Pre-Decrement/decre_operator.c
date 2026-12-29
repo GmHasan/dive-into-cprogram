@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main() {
 
-        int a, x;
+    int a, x;
     a = 5;
 
     // "a" variable er value er sathe aage 1 biyog hobe, the "x" variable e assign hobe
